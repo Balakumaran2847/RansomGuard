@@ -1,0 +1,34 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+
+# Generated databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Runtime sandbox and quarantine
+demo_sandbox/
+sandbox_live/
+quarantine/
+
+# Python caches
+.pytest_cache/
+.mypy_cache/
+.coverage
+*.pid

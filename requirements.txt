@@ -1,0 +1,9 @@
+psutil
+watchdog
+scikit-learn
+pandas
+numpy
+joblib
+cryptography
+streamlit
+plotly

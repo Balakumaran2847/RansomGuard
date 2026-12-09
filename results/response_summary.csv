@@ -1,0 +1,10 @@
+attack,trials,no_defence,with_guard,terminated,ttk,saved_%
+b64evasive-medium,3,200.0,20.0,1.0,1.11,90.0
+copydelete-medium,3,200.0,18.33,1.0,1.11,90.8
+inplace-medium,3,200.0,19.67,1.0,1.1,90.2
+lowslow,3,200.0,2.0,1.0,1.09,99.0
+partial-medium,3,200.0,19.0,1.0,1.11,90.5
+rename-fast,3,200.0,196.0,0.67,1.15,2.0
+rename-medium,3,200.0,18.0,1.0,1.11,91.0
+rename-slow,3,200.0,5.0,1.0,1.09,97.5
+xorstream-medium,3,200.0,18.67,1.0,1.11,90.7

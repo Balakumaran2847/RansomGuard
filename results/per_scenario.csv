@@ -1,0 +1,57 @@
+model,algo,scenario,type,window_alert_rate,runs_detected_or_flagged,median_windows_to_detect,n_active_windows,n_runs
+Original model (unseen),RandomForest,attack-b64evasive-medium,attack,0.0,0.0,,21,3
+Original model (unseen),RandomForest,attack-copydelete-fast,attack,0.0,0.0,,4,3
+Original model (unseen),RandomForest,attack-copydelete-medium,attack,0.0,0.0,,22,3
+Original model (unseen),RandomForest,attack-lowslow-slow,attack,1.0,1.0,1.0,294,3
+Original model (unseen),RandomForest,attack-partial-fast,attack,0.0,0.0,,3,3
+Original model (unseen),RandomForest,attack-partial-medium,attack,0.0,0.0,,25,3
+Original model (unseen),RandomForest,attack-xorstream-medium,attack,1.0,1.0,1.0,21,3
+Original model (unseen),RandomForest,benign-backup,benign,0.0,0.0,,24,3
+Original model (unseen),RandomForest,benign-compile,benign,0.0,0.0,,27,3
+Original model (unseen),RandomForest,benign-logrotate,benign,0.0,0.0,,27,3
+Original model (unseen),RandomForest,benign-massrename,benign,0.0,0.0,,27,3
+Original model (unseen),RandomForest,benign-mediawrite,benign,0.0,0.0,,27,3
+Original model (unseen),RandomForest,benign-sync,benign,0.0,0.0,,27,3
+Original model (unseen),RandomForest,benign-zipbulk,benign,0.0,0.0,,12,3
+Original model (unseen),DecisionTree,attack-b64evasive-medium,attack,0.0,0.0,,21,3
+Original model (unseen),DecisionTree,attack-copydelete-fast,attack,1.0,1.0,1.0,4,3
+Original model (unseen),DecisionTree,attack-copydelete-medium,attack,1.0,1.0,1.0,22,3
+Original model (unseen),DecisionTree,attack-lowslow-slow,attack,1.0,1.0,1.0,294,3
+Original model (unseen),DecisionTree,attack-partial-fast,attack,0.0,0.0,,3,3
+Original model (unseen),DecisionTree,attack-partial-medium,attack,0.0,0.0,,25,3
+Original model (unseen),DecisionTree,attack-xorstream-medium,attack,1.0,1.0,1.0,21,3
+Original model (unseen),DecisionTree,benign-backup,benign,0.0,0.0,,24,3
+Original model (unseen),DecisionTree,benign-compile,benign,0.0,0.0,,27,3
+Original model (unseen),DecisionTree,benign-logrotate,benign,1.0,1.0,1.0,27,3
+Original model (unseen),DecisionTree,benign-massrename,benign,0.0,0.0,,27,3
+Original model (unseen),DecisionTree,benign-mediawrite,benign,0.0,0.0,,27,3
+Original model (unseen),DecisionTree,benign-sync,benign,0.0,0.0,,27,3
+Original model (unseen),DecisionTree,benign-zipbulk,benign,0.0,0.0,,12,3
+Leave-one-scenario-out,RandomForest,attack-b64evasive-medium,attack,1.0,1.0,1.0,21,3
+Leave-one-scenario-out,RandomForest,attack-copydelete-fast,attack,1.0,1.0,1.0,4,3
+Leave-one-scenario-out,RandomForest,attack-copydelete-medium,attack,0.0,0.0,,22,3
+Leave-one-scenario-out,RandomForest,attack-lowslow-slow,attack,1.0,1.0,1.0,294,3
+Leave-one-scenario-out,RandomForest,attack-partial-fast,attack,1.0,1.0,1.0,3,3
+Leave-one-scenario-out,RandomForest,attack-partial-medium,attack,1.0,1.0,1.0,25,3
+Leave-one-scenario-out,RandomForest,attack-xorstream-medium,attack,1.0,1.0,1.0,21,3
+Leave-one-scenario-out,RandomForest,benign-backup,benign,0.0,0.0,,24,3
+Leave-one-scenario-out,RandomForest,benign-compile,benign,0.0,0.0,,27,3
+Leave-one-scenario-out,RandomForest,benign-logrotate,benign,1.0,1.0,1.0,27,3
+Leave-one-scenario-out,RandomForest,benign-massrename,benign,0.0,0.0,,27,3
+Leave-one-scenario-out,RandomForest,benign-mediawrite,benign,0.0,0.0,,27,3
+Leave-one-scenario-out,RandomForest,benign-sync,benign,0.0,0.0,,27,3
+Leave-one-scenario-out,RandomForest,benign-zipbulk,benign,0.0,0.0,,12,3
+Leave-one-scenario-out,DecisionTree,attack-b64evasive-medium,attack,1.0,1.0,1.0,21,3
+Leave-one-scenario-out,DecisionTree,attack-copydelete-fast,attack,1.0,1.0,1.0,4,3
+Leave-one-scenario-out,DecisionTree,attack-copydelete-medium,attack,0.0,0.0,,22,3
+Leave-one-scenario-out,DecisionTree,attack-lowslow-slow,attack,1.0,1.0,1.0,294,3
+Leave-one-scenario-out,DecisionTree,attack-partial-fast,attack,1.0,1.0,1.0,3,3
+Leave-one-scenario-out,DecisionTree,attack-partial-medium,attack,1.0,1.0,1.0,25,3
+Leave-one-scenario-out,DecisionTree,attack-xorstream-medium,attack,1.0,1.0,1.0,21,3
+Leave-one-scenario-out,DecisionTree,benign-backup,benign,0.0,0.0,,24,3
+Leave-one-scenario-out,DecisionTree,benign-compile,benign,0.0,0.0,,27,3
+Leave-one-scenario-out,DecisionTree,benign-logrotate,benign,1.0,1.0,1.0,27,3
+Leave-one-scenario-out,DecisionTree,benign-massrename,benign,0.0,0.0,,27,3
+Leave-one-scenario-out,DecisionTree,benign-mediawrite,benign,0.0,0.0,,27,3
+Leave-one-scenario-out,DecisionTree,benign-sync,benign,0.0,0.0,,27,3
+Leave-one-scenario-out,DecisionTree,benign-zipbulk,benign,0.0,0.0,,12,3

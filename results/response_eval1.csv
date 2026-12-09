@@ -1,0 +1,9 @@
+attack,trial,files,damaged_no_defence,damaged_with_guard,terminated,time_to_terminate_s,max_confidence,windows_flagged,last_action
+rename-medium,1,200,200,19,True,1.1,1.0,1,TERMINATED (pid=279)
+rename-medium,2,200,200,19,True,1.1,1.0,1,TERMINATED (pid=287)
+inplace-medium,1,200,200,19,True,1.08,1.0,1,TERMINATED (pid=300)
+inplace-medium,2,200,200,18,True,1.08,1.0,1,TERMINATED (pid=308)
+partial-medium,1,200,200,21,True,1.11,0.96,1,TERMINATED (pid=327)
+partial-medium,2,200,200,19,True,1.12,0.96,1,TERMINATED (pid=331)
+b64evasive-medium,1,200,200,18,True,1.12,0.96,1,TERMINATED (pid=358)
+b64evasive-medium,2,200,200,18,True,1.14,0.96,1,TERMINATED (pid=362)

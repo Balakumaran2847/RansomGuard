@@ -1,0 +1,5 @@
+model,algo,precision,recall,f1,false_positive_rate
+Original model (unseen),RandomForest,1.0,0.808,0.894,0.0
+Original model (unseen),DecisionTree,0.927,0.874,0.9,0.1268
+Leave-one-scenario-out,RandomForest,0.932,0.944,0.938,0.1268
+Leave-one-scenario-out,DecisionTree,0.932,0.944,0.938,0.1268

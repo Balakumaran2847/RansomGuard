@@ -1,0 +1,11 @@
+attack,trial,files,damaged_no_defence,damaged_with_guard,terminated,time_to_terminate_s,max_confidence,windows_flagged,last_action
+rename-fast,1,200,200,186,True,1.14,1.0,1,TERMINATED (pid=261)
+rename-fast,2,200,200,200,False,,1.0,1,ALERT_ONLY_NO_SUSPECT (pid=None)
+rename-slow,1,200,200,5,True,1.1,1.0,1,TERMINATED (pid=340)
+rename-slow,2,200,200,5,True,1.09,1.0,1,TERMINATED (pid=348)
+copydelete-medium,1,200,200,17,True,1.09,1.0,1,TERMINATED (pid=370)
+copydelete-medium,2,200,200,19,True,1.11,1.0,1,TERMINATED (pid=379)
+xorstream-medium,1,200,200,18,True,1.08,1.0,1,TERMINATED (pid=396)
+xorstream-medium,2,200,200,20,True,1.08,1.0,1,TERMINATED (pid=401)
+lowslow,1,200,200,2,True,1.09,1.0,1,TERMINATED (pid=532)
+lowslow,2,200,200,2,True,1.11,1.0,1,TERMINATED (pid=536)

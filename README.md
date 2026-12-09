@@ -1,4 +1,4 @@
-# AI-Powered Ransomware Detection & Prevention (ITA1427, Team 9)
+# AI-Powered Ransomware Detection & Prevention 
 
 pip install -r requirements.txt
 
